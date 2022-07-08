@@ -12,7 +12,7 @@
 
 # 스플릿(split)
 문자열(String)을 배열로 바꿔주는 메소드? 이다.
- ex) String a = {a,b,c,d}; 
+ * ex) String a = {a,b,c,d}; 
       String[] b = a.split(",");    // ","을 기준으로 문자열이 배열로 생성이됨, 즉 b[0] = a, b[1] = b, b[2] = c, b[3] = d 가 된다~
 
 # 문자열 포맷
