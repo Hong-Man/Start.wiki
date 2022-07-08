@@ -18,8 +18,19 @@
 # 문자열 포맷
 (%d) 정수형,  (%s) 문자열,  (%c) 문자 1개,  (%f)  실수형(float??)
  만약 문자열 안에 %를 추가하고 싶으면??? ---> %%를 쓰면 된다!
-  ---> System.out.printf("지금 습도는 %d%%이다.",60)  //지금 습도는 60%이다.
-
+  ---> System.out.printf("지금 습도는 %d%%이다.",60)  // 지금 습도는 60%이다.
+# 스트링버퍼(StringBuffer)
+문자열을 추가적으로 추가 할 수 있으므로 수정이 많은 곳에 사용되면 좋다. 그러나 String보다 메모리사용량도 많고 속도도 느리다고 하니 상황에 맞게 쓰자.
+## StringBuffer sb = new StringBuffur(); //sb라는 새로운 StringBuffer 객체를 생성
+###  append
+StringBuffer에 문자열을 추가하는 기능
+* sb.append("안녕");  // "안녕"
+* sb.append(" 하세요");  // "안녕"+" 하세요"
+* System.out.println(sb); // 안녕 하세요
+### insert
+* sb.append("안녕 하세요"); // 안녕 하세요
+* sb.insert(0, "선생님 ")  // 0번 인덱스에 "선생님 "을 추가함 ---> "선생님 안녕 하세요"
+* System.out.println(sb); // 선생님 안녕 하세요
 
 ***
 
