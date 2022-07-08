@@ -23,6 +23,7 @@
 
 ***
 
-# 조건문(if, while)에는 조건이니까 boolean타입의 값(true Or false)가 와야한다.
+# 조건문(if, while)
+조건이니까 boolean타입의 값(true Or false)가 와야한다.
 
                 
